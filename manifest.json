@@ -11,6 +11,16 @@
       "replaces_all_before": false,
       "supersedes": [],
       "summary": "Unify cabbie and zebra taxi roof lights (lights/lightson), update materials.usda hashes and 1024/512 basecolor + emissive DDS"
+    },
+    {
+      "id": "20261216_01_fix_fla_asi_load",
+      "file": "20261216_01_fix_fla_asi_load.zip",
+      "url": "https://github.com/351papapa/VCRTXRemix-Updates/releases/download/20261216_01_fix_fla_asi_load/20261216_01_fix_fla_asi_load.zip",
+      "sha256": "71C3A13A65D535A22AA6AA8BCB733076529435602EE44194A987255B1956AAF5",
+      "size": 364,
+      "replaces_all_before": false,
+      "supersedes": [],
+      "summary": "Set LoadFromScriptsOnly=0 in scripts/global.ini and plugins/global.ini so Ultimate ASI Loader loads root ASI plugins (FLA / CLEO) before WinMain instead of Mss32.dll late-loading them"
     }
   ]
 }

@@ -1,5 +1,16 @@
 {
   "schema": 1,
   "repo": "351papapa/VCRTXRemix-Updates",
-  "updates": []
+  "updates": [
+    {
+      "id": "20261215_01_cabbie_zebra_rtx_fix",
+      "file": "20261215_01_cabbie_zebra_rtx_fix.zip",
+      "url": "https://github.com/351papapa/VCRTXRemix-Updates/releases/download/20261215_01_cabbie_zebra_rtx_fix/20261215_01_cabbie_zebra_rtx_fix.zip",
+      "sha256": "DFB106D5F00A3DC567054DCF2649829D029F5758EB4DE7441062346F493ED84A",
+      "size": 2930104,
+      "replaces_all_before": false,
+      "supersedes": [],
+      "summary": "Unify cabbie and zebra taxi roof lights (lights/lightson), update materials.usda hashes and 1024/512 basecolor + emissive DDS"
+    }
+  ]
 }

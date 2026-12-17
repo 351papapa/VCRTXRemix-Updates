@@ -31,6 +31,16 @@
       "replaces_all_before": false,
       "supersedes": [],
       "summary": "Fix VegetationIPL white models & hedge fallback (vegetation.txd #19 KB_Plant_Imp RW version 0x1803FFFF->0x1003FFFF), update 95 terrain/road/shoreline USDs (COL alignment, seam welds, and 5 rebuilt shoreline USDs with 0mm 3D seam welds and rounded bevels), adjust shoreline roughness DDS (1024/512) & UV scale, ground floating Ocean Drive new_bushtest/veg_palm04, and align oceandn road seam offsets"
+    },
+    {
+      "id": "20261217_02_disable_saveloader_autoload",
+      "file": "20261217_02_disable_saveloader_autoload.zip",
+      "url": "https://github.com/351papapa/VCRTXRemix-Updates/releases/download/20261217_02_disable_saveloader_autoload/20261217_02_disable_saveloader_autoload.zip",
+      "sha256": "255637D903EDEDF2B5F2D168279EDB41E37EFA10F845547E6764C35F24C23496",
+      "size": 673,
+      "replaces_all_before": false,
+      "supersedes": [],
+      "summary": "Disable III.VC.SA.SaveLoader automatic save loading (LoadSlot = -1 so the game lands on the main menu while keeping SkipIntro = 1 and DisableLoadingScreens = 1)"
     }
   ]
 }

@@ -41,6 +41,16 @@
       "replaces_all_before": false,
       "supersedes": [],
       "summary": "Disable III.VC.SA.SaveLoader automatic save loading (LoadSlot = -1 so the game lands on the main menu while keeping SkipIntro = 1 and DisableLoadingScreens = 1)"
+    },
+    {
+      "id": "20261218_01_veh_pbr_pools_molotov_wheels_exempt",
+      "file": "20261218_01_veh_pbr_pools_molotov_wheels_exempt.zip",
+      "url": "https://github.com/351papapa/VCRTXRemix-Updates/releases/download/20261218_01_veh_pbr_pools_molotov_wheels_exempt/20261218_01_veh_pbr_pools_molotov_wheels_exempt.zip",
+      "sha256": "7C24194FF96D10C24ED0DEA339CB505B3461CF1A49FE3375B47A6E77322ED480",
+      "size": 18865121,
+      "replaces_all_before": false,
+      "supersedes": [],
+      "summary": "Fix 60 vehicle <bit> PBR roughness/metallic materials (119 BC4 DX10 DDS, 1024/512 tiered + #077 polmav matte isolation); separate pool/tank water surfaces (ap_hotelpool, od_bighotpool, ci_extertank) into dedicated water USDs for RTX water effects; weld/bevel airport & Fort Baxter shoreline seams (SM_ap_rland01/02, SM_mc_ground1/2, sm_mc_ground5); make downtown & new_inside elevator ceiling light panels emissive; upgrade Molotov & ped-fire effects (fade-in/out + v3 FPS optimization, vc_molotov_fire/glow DDS + RemixCoreVC.asi); replace all 10 wheel LOD1 meshes with VC DE LOD1 USDs (fixing Offroad_Lod1 +0.25 V UV offset) and hide remaining 5 LOD1 tyre64a treads without modifying wheels.DFF; auto-upgrade default VegetationIPL DensityExemptModels (without overwriting CPU/RAM presets) to exempt 108 indoor shop fixture models (593 instances: pharmacy shelves, jewelry cases, pizza/fast-food kitchenware, fridges, 7-11/mall shelves, clothing counters/stands, doors, ceiling, and mall lights)"
     }
   ]
 }

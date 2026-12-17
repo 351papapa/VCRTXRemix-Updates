@@ -21,6 +21,16 @@
       "replaces_all_before": false,
       "supersedes": [],
       "summary": "Set LoadFromScriptsOnly=0 in scripts/global.ini and plugins/global.ini so Ultimate ASI Loader loads root ASI plugins (FLA / CLEO) before WinMain instead of Mss32.dll late-loading them"
+    },
+    {
+      "id": "20261217_01_terrain_seams_veg_txd_fix",
+      "file": "20261217_01_terrain_seams_veg_txd_fix.zip",
+      "url": "https://github.com/351papapa/VCRTXRemix-Updates/releases/download/20261217_01_terrain_seams_veg_txd_fix/20261217_01_terrain_seams_veg_txd_fix.zip",
+      "sha256": "C178E231517789BE678A8713F0FD81E80EDCD3FACDFE2203BB77B707F37DF14D",
+      "size": 24045066,
+      "replaces_all_before": false,
+      "supersedes": [],
+      "summary": "Fix VegetationIPL white models & hedge fallback (vegetation.txd #19 KB_Plant_Imp RW version 0x1803FFFF->0x1003FFFF), update 95 terrain/road/shoreline USDs (COL alignment, seam welds, and 5 rebuilt shoreline USDs with 0mm 3D seam welds and rounded bevels), adjust shoreline roughness DDS (1024/512) & UV scale, ground floating Ocean Drive new_bushtest/veg_palm04, and align oceandn road seam offsets"
     }
   ]
 }

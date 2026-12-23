@@ -1,6 +1,20 @@
 {
   "schema": 1,
   "repo": "351papapa/VCRTXRemix-Updates",
+  "github_mirrors": [
+    "https://gh-proxy.com/",
+    "https://gh-proxy.org/",
+    "https://cdn.gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://hk.gh-proxy.com/"
+  ],
+  "runtime": {
+    "tag": "v1.1.0",
+    "file": "VCRTXRemix-Runtime-20261224.zip",
+    "url": "https://github.com/351papapa/dxvk-remix/releases/download/v1.1.0/VCRTXRemix-Runtime-20261224.zip",
+    "sha256": "B40D0AD34286F186B8FDC92AD4E0D799171410629345DB9509EF08C66AF0772A",
+    "size": 1005877229
+  },
   "updates": [
     {
       "id": "20261215_01_cabbie_zebra_rtx_fix",
@@ -51,6 +65,17 @@
       "replaces_all_before": false,
       "supersedes": [],
       "summary": "Fix 60 vehicle <bit> PBR roughness/metallic materials (119 BC4 DX10 DDS, 1024/512 tiered + #077 polmav matte isolation); separate pool/tank water surfaces (ap_hotelpool, od_bighotpool, ci_extertank) into dedicated water USDs for RTX water effects; weld/bevel airport & Fort Baxter shoreline seams (SM_ap_rland01/02, SM_mc_ground1/2, sm_mc_ground5); make downtown & new_inside elevator ceiling light panels emissive; upgrade Molotov & ped-fire effects (fade-in/out + v3 FPS optimization, vc_molotov_fire/glow DDS + RemixCoreVC.asi); replace all 10 wheel LOD1 meshes with VC DE LOD1 USDs (fixing Offroad_Lod1 +0.25 V UV offset) and hide remaining 5 LOD1 tyre64a treads without modifying wheels.DFF; auto-upgrade default VegetationIPL DensityExemptModels (without overwriting CPU/RAM presets) to exempt 108 indoor shop fixture models (593 instances: pharmacy shelves, jewelry cases, pizza/fast-food kitchenware, fridges, 7-11/mall shelves, clothing counters/stands, doors, ceiling, and mall lights)"
+    },
+    {
+      "id": "20261224_01_missing_models_roads_sign_fix",
+      "file": "20261224_01_missing_models_roads_sign_fix.zip",
+      "url": "https://github.com/351papapa/VCRTXRemix-Updates/releases/download/20261224_01_missing_models_roads_sign_fix/20261224_01_missing_models_roads_sign_fix.zip",
+      "sha256": "539F21AB89700ECDD054074FCCBD2E2B492EF00BCCE083CEF13A851F6D1E568E",
+      "size": 78233736,
+      "replaces_all_before": false,
+      "supersedes": [],
+      "summary": "Fix missing Ocean Drive daytime alley road (od_alleys1_01_dy); fix Escobar International Airport night sign texture mismatch (mat_6300E4E178A1F64A -> apt_sign1); add modular layer layers/buildings/models_missing_world_and_scm.usda restoring 298 unreplaced non-LOD VC DE models (303 mounts / 947 unique mesh overs, 294 new USDs, 102 tiered 1024/512 DDS textures); disable rtx.enableIndexBufferMemoization in rtx.conf to prevent memory leaks; update RemixCoreVC.asi + VC_rainstorm/VC_thunderstorm presets with 1:1 vanilla thunder-synced lightning (Weather 2 & 5, NUMOS + Skybox modes) and post-rain double rainbow sync (suppressing vanilla 2D bars); add supplemental VCRTXRemix/ExtraNoRainZones.txt no-rain cullzone loader (including Ken's Office) and ScopeViewfinderFix (1:1 sniper scope & 4:3 camera viewfinder); weld SM_lithavroad3.usd and SM_littlharoadgg2.usd road/seawall/sidewalk boundary seams (7-16 cm -> <=0.5 mm); fix Casa Grande door opacity, hide airport static plane/prop baked ground shadows, rebuild smooth beveled SM_starblocks04/SM_ap_rland01/SM_ap_rland02, and enable alpha-cutout on 68 missing-model cutout props; normalize 55 raw 10000.0 emissives and 29 missing textures/PBR maps across restored VCPD HQ and 298 models, disable glassblock emission globally, and re-anchor 21 untextured/tiny splits; weld open world-space terrain seams across 29 modified DE terrain meshes (including Washington Beach / Ocean Drive wshbuildws27/28, miamiland_kb01_nt, od_lhland curbs & corners) and remove folded vertical blade/crease artifacts; restore pristine DE golf pond islands (gf_mainisl4_01/5_01/6a_01/1b_01/2a_01) with zero-deformation underwater lakebed bridges sealing pre-existing DE Pond 1 & Pond 2 slits.",
+      "size_bytes": 78233736
     }
   ]
 }

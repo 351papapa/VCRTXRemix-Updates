@@ -15,6 +15,14 @@ Each date-named release `.zip` (e.g. `20261215_01_cabbie_zebra_rtx_fix.zip`) may
 
 ## Manifest Rules (`manifest.json`)
 
+Top-level fields in `manifest.json`:
+
+- `schema` — Manifest schema version (`1`)
+- `repo` — Updates repository (`351papapa/VCRTXRemix-Updates`)
+- `github_mirrors` — Optional ordered list of public GitHub download mirrors (used by the ZH installer with automatic fallback to direct GitHub)
+- `runtime` — Optional pointer to the latest standalone Runtime archive (`tag`, `file`, `url`, `sha256`, `size`) from [`351papapa/dxvk-remix`](https://github.com/351papapa/dxvk-remix/releases), verified by SHA-256 before extraction
+- `updates` — Chronological array of incremental/rollup update packages
+
 Each entry in `updates` (chronological order) supports:
 
 - `id` — Chronological update identifier (`YYYYMMDD_NN_short_name`)

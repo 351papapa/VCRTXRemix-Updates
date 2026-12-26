@@ -8,6 +8,16 @@
     "https://edgeone.gh-proxy.com/",
     "https://hk.gh-proxy.com/"
   ],
+  "installer": {
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "zh_url": "https://github.com/351papapa/VCRTXRemix-Installer/releases/download/v1.1.1/VCRTXRemix-Installer-ZH.exe",
+    "zh_sha256": "86EF894FF1FCDA0CF7B22A2541EC36C3BEF8C3FB1185365E1129B656E2BBAFB6",
+    "en_url": "https://github.com/351papapa/VCRTXRemix-Installer/releases/download/v1.1.1/VCRTXRemix-Installer-EN.exe",
+    "en_sha256": "4FABDF3A9191C7A2E4E81F96D3A7C49CBC62E995895B8793D400AAA98E4D8E03",
+    "notes_zh": "1. 修复高 DPI 缩放/小屏看不到底部安装按钮的问题（底部固定操作栏 + 上半区可滚动）\n2. 安装前自动检测上游更新并弹窗询问是否一并下载更新\n3. 检测非标准 3,017 KB gta-vc.exe 时给出 Mod Loader UNKNOWN GAME 预警",
+    "notes_en": "1. Fix clipped Install/Update button on 125%-200% Windows DPI scaling & small screens (pinned bottom bar + scrollable upper layout)\n2. Pre-install upstream update check with Yes/No prompt to include newer updates\n3. Warn on non-standard gta-vc.exe file sizes (Mod Loader UNKNOWN GAME prevention)"
+  },
   "runtime": {
     "tag": "v1.1.0",
     "file": "VCRTXRemix-Runtime-20261224.zip",
